@@ -1,0 +1,114 @@
+/* ZÁKLAD */
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background-color: #f4f7f4;
+    color: #333;
+}
+
+/* HLAVIČKA - Zelená s logem a textem v řadě */
+header {
+    background-color: #2d5a27;
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+    border-bottom: 5px solid #8b4513;
+}
+
+.brand-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px; /* Mezera mezi logem a nápisem */
+    margin-bottom: 10px;
+}
+
+.header-logo {
+    height: 70px; /* Velikost loga */
+    width: auto;
+    border-radius: 5px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.8rem;
+    letter-spacing: 1px;
+}
+
+.slogan { margin: 0; font-style: italic; opacity: 0.9; }
+
+/* NAVIGACE */
+nav {
+    background-color: #3e7d37;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+nav li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 18px 25px;
+    font-weight: bold;
+}
+nav li a:hover { background-color: #2d5a27; }
+
+/* SEKCE */
+main { max-width: 1000px; margin: 30px auto; padding: 0 20px; }
+section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+h2 { color: #2d5a27; border-bottom: 2px solid #8b4513; padding-bottom: 10px; }
+
+/* SLUŽBY */
+.seznam-sluzeb { column-count: 2; padding-left: 20px; }
+
+/* REFERENCE PŘED A PO */
+.karta-projekt { margin-bottom: 40px; }
+.srovnani-fotek { display: flex; gap: 15px; margin: 20px 0; }
+.foto-box { flex: 1; position: relative; }
+.foto-box img { width: 100%; height: 300px; object-fit: cover; border-radius: 8px; }
+
+.stitek {
+    display: block;
+    text-align: center;
+    padding: 5px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: white;
+    border-radius: 4px;
+    margin-bottom: 5px;
+}
+.stitek-pred { background: #888; }
+.stitek-po { background: #2d5a27; }
+
+.popis-container {
+    background: #f9fdf9;
+    padding: 15px;
+    border-left: 4px solid #2d5a27;
+}
+
+/* KONTAKT */
+.kontakt-karta { text-align: center; background: #f1f8f1; padding: 20px; border-radius: 10px; }
+.kontakt-karta a { color: #2d5a27; font-weight: bold; text-decoration: none; }
+
+footer { text-align: center; padding: 40px; background: #111; color: #777; }
+
+/* RESPONZIVITA */
+@media (max-width: 768px) {
+    .brand-box { flex-direction: column; gap: 10px; }
+    .srovnani-fotek { flex-direction: column; }
+    .seznam-sluzeb { column-count: 1; }
+}
